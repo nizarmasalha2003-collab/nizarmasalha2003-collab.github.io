@@ -32,4 +32,4 @@ The academic study produced a project proposal, technical report and presentatio
 
 Defining the conditioned zone and its operating assumptions is an engineering decision that shapes every downstream equipment calculation.
 
-[View the portfolio case study](stadium-cooling.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/stadium-cooling.html)

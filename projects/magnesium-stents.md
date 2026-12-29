@@ -32,4 +32,4 @@ The deliverable was a materials and manufacturing literature study comparing can
 
 A material recommendation is more useful when it includes a plausible processing route and an understanding of the trade-offs.
 
-[View the portfolio case study](magnesium-stents.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/magnesium-stents.html)

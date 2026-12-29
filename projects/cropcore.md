@@ -32,4 +32,4 @@ The project produced an assembly and reusable component geometry. My role was th
 
 CAD is valuable as a shared engineering language, especially when a team needs to make a concept tangible quickly.
 
-[View the portfolio case study](cropcore.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/cropcore.html)

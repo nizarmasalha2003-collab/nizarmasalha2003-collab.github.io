@@ -32,4 +32,4 @@ The classroom project produced an engineering-economics presentation and a model
 
 Long-horizon outcomes can be driven by small differences in assumptions; the model structure matters as much as its final number.
 
-[View the portfolio case study](engineering-economics.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/engineering-economics.html)

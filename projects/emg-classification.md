@@ -32,4 +32,4 @@ The team produced a final presentation and model-comparison workflow covering 15
 
 Comparing models is only meaningful when the feature definitions, class distribution and evaluation split are understood.
 
-[View the portfolio case study](emg-classification.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/emg-classification.html)

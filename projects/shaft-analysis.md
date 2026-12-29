@@ -32,4 +32,4 @@ The report linked geometry, loading and material response and discussed why anal
 
 Disagreement between models is a prompt to inspect assumptions, load application and boundary conditions before trusting a result.
 
-[View the portfolio case study](shaft-analysis.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/shaft-analysis.html)

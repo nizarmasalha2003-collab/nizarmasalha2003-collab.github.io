@@ -32,4 +32,4 @@ The team developed the vehicle’s CAD, assembled the frame and pressure housing
 
 The most useful design work happened at subsystem interfaces: checking whether the power source, controllers, connectors and mechanical layout could work together in practice.
 
-[View the portfolio case study](subsea-rov.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/subsea-rov.html)

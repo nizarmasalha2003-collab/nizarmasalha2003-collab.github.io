@@ -32,4 +32,4 @@ The team project provided experience connecting component design with fabricatio
 
 A prototype is useful when it helps the team answer a fit, packaging or fabrication question.
 
-[View the portfolio case study](shell-eco-marathon.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/shell-eco-marathon.html)

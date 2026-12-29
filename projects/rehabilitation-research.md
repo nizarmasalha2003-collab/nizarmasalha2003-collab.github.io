@@ -32,4 +32,4 @@ The work identified measurement consistency as an engineering issue in its own r
 
 A useful model starts with a trustworthy measurement process. Understanding the experimental setup was as important as choosing a model.
 
-[View the portfolio case study](rehabilitation-research.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/rehabilitation-research.html)

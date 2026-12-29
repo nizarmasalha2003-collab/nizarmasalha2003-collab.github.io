@@ -32,4 +32,4 @@ The team produced a comparative materials study supported by experimental and ch
 
 Material performance depends on the service environment and failure mechanism, not just a material name or a single nominal property.
 
-[View the portfolio case study](corrosion.html)
+[View the portfolio case study](https://nizarmasalha2003-collab.github.io/projects/corrosion.html)
