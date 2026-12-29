@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-color-toggle]').forEach(button => { button.addEventListener('click', () => {const figure=button.closest('figure');const original=figure.classList.toggle('original-color');button.setAttribute('aria-pressed',String(original));button.textContent=original?'View monochrome':'View original color';});});
