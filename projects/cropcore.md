@@ -18,7 +18,7 @@ My contribution was CAD. I worked on the mechanical representation of the concep
 
 ### Project geometry
 
-The saved project contains an assembly and part exports for the main shell, rail, handle, covers and holders.
+The project’s CAD includes an assembly and component geometry for the main shell, rail, handle, covers and holders.
 
 ### Design communication
 
@@ -26,7 +26,7 @@ The CAD and exported geometry provided a common reference for discussing the con
 
 ## Outcome
 
-The project produced an assembly and reusable component geometry. This page credits my CAD contribution only; it does not assign me ownership of the electronics, sensing, entire system or imported component designs.
+The project produced an assembly and reusable component geometry. My role was the CAD contribution within the multidisciplinary team.
 
 ## Engineering takeaway
 

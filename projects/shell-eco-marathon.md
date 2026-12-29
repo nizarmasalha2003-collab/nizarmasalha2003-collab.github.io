@@ -18,15 +18,15 @@ My project background includes SolidWorks and 3D-printing work on electromechani
 
 ### Available design assets
 
-The saved vehicle-project material contains a battery case, cover, STL exports and print-preparation files.
+The vehicle project includes battery-case and cover CAD, STL exports and print-preparation files.
 
 ### Team context
 
-The enclosure shown belongs to the team project. This portfolio does not assign every vehicle component or team performance result to me.
+The enclosure shown is a team-project asset, illustrating the mechanical design and prototyping context of the work.
 
 ## Outcome
 
-The team project provided experience connecting component design with fabrication and vehicle integration. Cost, development-time and fuel-use percentages are omitted because their original comparison records have not been established.
+The team project provided experience connecting component design with fabrication and vehicle integration.
 
 ## Engineering takeaway
 

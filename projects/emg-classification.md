@@ -14,7 +14,7 @@ The team worked with EMG recordings representing multiple upper-limb motions. Th
 
 ### Feature pipeline
 
-My contributor folder contains feature-extraction and experimental-organization scripts used to prepare and inspect the data.
+I contributed feature-extraction and experimental-organization scripts to prepare and inspect the data.
 
 ### Data understanding
 
@@ -22,11 +22,11 @@ I worked on class-imbalance reporting and plots for comparing features and movem
 
 ### Model comparison
 
-The project compared multiple classifiers. My saved contributions include classification scripts; other team members’ models remain credited as team work.
+The project compared multiple classifiers. I contributed classification scripts as part of this shared model-comparison effort.
 
 ## Outcome
 
-The team produced a final presentation and model-comparison workflow. The final project describes 15 subjects and six functional motions. No participant data or unverified accuracy percentage is published here.
+The team produced a final presentation and model-comparison workflow covering 15 subjects and six functional motions.
 
 ## Engineering takeaway
 

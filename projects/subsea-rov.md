@@ -22,11 +22,11 @@ An early tethered-power approach led to a revised onboard-battery approach. The 
 
 ### Integration
 
-The project brought together a Raspberry Pi, motor controllers, thrusters, camera and an operator interface. Our records document individual thruster bench tests and bidirectional PWM response.
+The project brought together a Raspberry Pi, motor controllers, thrusters, camera and an operator interface. The team bench-tested individual thrusters for bidirectional PWM response.
 
 ## Outcome
 
-The team developed the vehicle’s CAD and assembled the frame and pressure housing. My case study focuses on electrical design and bench integration; completed underwater operation is not claimed.
+The team developed the vehicle’s CAD, assembled the frame and pressure housing, and bench-tested thrusters. My contribution centered on the power and communications architecture and electrical integration.
 
 ## Engineering takeaway
 

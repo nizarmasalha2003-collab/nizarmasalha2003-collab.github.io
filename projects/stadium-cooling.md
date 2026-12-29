@@ -26,7 +26,7 @@ The project connected sensible and latent loads with psychrometric analysis and 
 
 ## Outcome
 
-The work produced a project proposal, technical report source and presentation. It was an academic modeled study, not a commissioned design or a claim that we designed the installed stadium cooling system.
+The academic study produced a project proposal, technical report and presentation connecting zone assumptions to cooling-load calculations.
 
 ## Engineering takeaway
 

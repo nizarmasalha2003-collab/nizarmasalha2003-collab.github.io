@@ -26,7 +26,7 @@ The analysis connected grain size and strength with manufacturing choices. I was
 
 ## Outcome
 
-The deliverable was a materials and manufacturing literature study. It does not represent a fabricated implant, clinical validation or a medical device developed for use.
+The deliverable was a materials and manufacturing literature study comparing candidate materials and processing routes for the application.
 
 ## Engineering takeaway
 

@@ -18,7 +18,7 @@ Our team compared stainless steel, mild steel and AA5083 aluminum under 3.5 wt% 
 
 ### Characterization
 
-The project archive includes experimental methodology, microscopy and SEM/EDS material alongside the report and presentation.
+The study combined experimental methodology with microscopy and SEM/EDS characterization, documented in the team report and presentation.
 
 ### Technical communication
 
@@ -26,7 +26,7 @@ I was a named coauthor of the team’s report and presentation, which connected 
 
 ## Outcome
 
-The project produced a comparative materials study supported by experimental and characterization records. The work is presented as a team investigation; individual ownership of every measurement is not implied.
+The team produced a comparative materials study supported by experimental and characterization records.
 
 ## Engineering takeaway
 

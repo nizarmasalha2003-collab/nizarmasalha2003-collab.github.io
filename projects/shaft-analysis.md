@@ -26,7 +26,7 @@ A load-position study explored the relationship between bending moment arm, defl
 
 ## Outcome
 
-The report linked geometry, loading and material response and discussed why analytical and numerical predictions differed. The results are an academic design analysis, not a certified production design.
+The report linked geometry, loading and material response and discussed why analytical and numerical predictions differed.
 
 ## Engineering takeaway
 

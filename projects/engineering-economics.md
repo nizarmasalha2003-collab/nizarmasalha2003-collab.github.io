@@ -26,7 +26,7 @@ The team presented the balance trajectory and the trade-offs between scholarship
 
 ## Outcome
 
-The project produced an engineering-economics presentation and a modeled fund trajectory. It is a classroom planning scenario rather than investment advice or an operating endowment.
+The classroom project produced an engineering-economics presentation and a modeled fund trajectory, with explicit assumptions for the accumulation and withdrawal phases.
 
 ## Engineering takeaway
 
