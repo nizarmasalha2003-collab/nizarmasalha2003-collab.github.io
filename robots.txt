@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /preview/
+
+Sitemap: https://nizarmasalha2003-collab.github.io/sitemap.xml

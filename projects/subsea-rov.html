@@ -1,1 +1,114 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Subsea inspection ROV | Nizar Al-Masalha</title><meta name="description" content="Power, communications and subsystem integration for a remotely operated underwater inspection vehicle."><meta property="og:title" content="Subsea inspection ROV | Nizar Al-Masalha"><meta property="og:description" content="Power, communications and subsystem integration for a remotely operated underwater inspection vehicle."><meta property="og:type" content="website"><meta name="theme-color" content="#f6f3ec"><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../styles.css"></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="../index.html">Nizar Al-Masalha<span>MECHANICAL ENGINEERING</span></a><nav aria-label="Main navigation"><a href="../index.html#work">Projects</a><a href="../index.html#about">About</a><a href="../index.html#experience">Experience</a><a class="nav-link" href="https://github.com/nizarmasalha2003-collab">GitHub ↗</a></nav></header><main id="main" class="case"><a class="back" href="../index.html#work">← All projects</a><div class="case-title"><p class="eyebrow">Hardware / 2025–2026</p><h1>Subsea inspection ROV</h1><p class="case-lead">Power, communications and subsystem integration for a remotely operated underwater inspection vehicle.</p><p class="role">Power &amp; communications · senior design team</p></div><figure class="case-figure"><img src="../assets/rov-cad.jpg" alt="Team vehicle CAD from the senior-design project. My focus was power and communications." width="1000" height="700"><figcaption>Team vehicle CAD from the senior-design project. My focus was power and communications.</figcaption></figure><div class="case-layout"><aside><p class="eyebrow">TOOLS & METHODS</p><ul><li>Power systems</li><li>Hardware integration</li><li>CAD</li><li>Bench testing</li></ul><a href="#contribution">Contribution ↓</a><a href="#outcome">Outcome ↓</a></aside><div class="case-body"><section><p class="eyebrow">01 / THE PROBLEM</p><h2>The engineering challenge.</h2><p>An inspection vehicle brings propulsion, computing, sensing and control into a compact mechanical package. The engineering challenge was to make the electrical architecture practical within the team’s hardware, packaging and budget constraints.</p></section><section id="contribution"><p class="eyebrow">02 / THE WORK</p><h2>Decisions, methods & contribution.</h2><div class="method"><h3>Power architecture</h3><p>I worked on power and communications: component selection and integration, power-demand calculations, battery sizing and the control interface.</p></div><div class="method"><h3>Trade-offs</h3><p>An early tethered-power approach led to a revised onboard-battery approach. The work required comparing voltage, current demand, available hardware and the practical burden of each configuration.</p></div><div class="method"><h3>Integration</h3><p>The project brought together a Raspberry Pi, motor controllers, thrusters, camera and an operator interface. The team bench-tested individual thrusters for bidirectional PWM response.</p></div></section><section id="outcome"><p class="eyebrow">03 / THE OUTCOME</p><h2>What the work produced.</h2><p>The team developed the vehicle’s CAD, assembled the frame and pressure housing, and bench-tested thrusters. My contribution centered on the power and communications architecture and electrical integration.</p></section><section class="lesson"><p class="eyebrow">ENGINEERING TAKEAWAY</p><p>The most useful design work happened at subsystem interfaces: checking whether the power source, controllers, connectors and mechanical layout could work together in practice.</p></section></div></div><div class="case-bottom"><a class="button" href="../index.html#work">Explore more projects <span>↗</span></a></div></main><footer><p>Nizar Al-Masalha <span>Mechanical engineering · Physical systems</span></p><a href="../index.html#work">Back to projects ↑</a></footer></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Subsea ROV — Nizar Al-Masalha</title><meta name="description" content="How I mapped the ROV’s power and communications in Microsoft Visio, adapted the design to a smaller budget and integrated the hardware.">
+<meta name="theme-color" content="#091426"><link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../glass.css"><script defer src="../glass.js"></script><link rel="stylesheet" href="../explore.css?v=14"><script src="../explore.js?v=33" defer></script><link rel="stylesheet" href="../circuits.css?v=14"><script src="../circuits.js?v=33" defer></script><link rel="stylesheet" href="../finish.css?v=14"><link rel="stylesheet" href="../rov-story.css?v=33"></head>
+<body class="folio study" id="top"><a class="skip" href="#main">Skip to content</a><div class="glow"></div>
+<nav class="rail glass" aria-label="Main navigation"><a href="../index.html#main"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>Home</span></a><a href="../index.html#work" aria-current="location"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span>Projects</span></a><a href="../index.html#about"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 7 0 0 1 16 0"/></svg><span>About</span></a><a href="../assets/docs/Nizar-Al-Masalha-Resume.pdf?v=33"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h5"/></svg><span>Resume</span></a><a href="mailto:nizar.masalha2003@gmail.com"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM2 6l10 8L22 6"/></svg><span>Contact</span></a></nav>
+<div class="identity"><a href="../index.html#main"><strong>Nizar Al-Masalha</strong><span>Mechanical Engineer <b>·</b> MBA Candidate</span></a><a class="mail glass" aria-label="Email Nizar" href="mailto:nizar.masalha2003@gmail.com"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM2 6l10 8L22 6"/></svg><span>Get in touch</span></a></div>
+<main id="main">
+<div class="showcase">
+<section class="spotlight" aria-labelledby="title">
+<div class="discipline">Power &amp; communications</div><h1 id="title"><button type="button" data-open-rov aria-controls="tour">Subsea ROV</button></h1>
+<p>I selected the hardware for our underwater inspection robot. When the budget changed, I redesigned the power system around equipment we already had.</p>
+<button class="model launch-model" aria-label="Start the Subsea ROV tour" type="button" data-open-rov aria-controls="tour"><img class="hero" src="../assets/images/rov-entry.webp" alt="Team CAD of the inspection ROV with the pressure housing above the thrusters" draggable="false" fetchpriority="high"></button>
+<div class="launch-actions"><button type="button" class="open-rov start-tour" data-open-rov aria-controls="tour"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2.8 7v10l9.2 5 9.2-5V7ZM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg>Explore in 3D</button>
+<a class="role-link" href="#my-role">My design process</a></div>
+</section>
+</div>
+<nav class="chapters glass" aria-label="My design process"><a href="#revisions">Visio</a><a href="#budget">Budget</a><a href="#power">Power</a><a href="#choice">Frame</a><a href="#outcome">Assembly</a></nav>
+<article id="my-role">
+<section id="revisions">
+<div class="diagram-layout">
+<div><div class="kicker">Electrical integration · Microsoft Visio</div>
+<h2>How would we power and control eight thrusters?</h2>
+<ol class="visio-steps">
+<li><strong>Research other ROVs</strong><p>I read ROV design guides and watched builds to see how pilots sent power and commands underwater.</p></li>
+<li><strong>Draw the system</strong><p>I taught myself Visio and drew separate paths for power, pilot commands and video.</p></li>
+<li><strong>Check compatibility</strong><p>I matched each thruster to a speed controller and checked voltages and signals before ordering.</p></li>
+</ol></div>
+<div id="diagram" class="schematic glass" aria-label="Electrical process diagram" role="region">
+<div class="flow-top">
+<span id="flow-title">Process diagram</span>
+<div class="flow-tabs" role="group" aria-label="Diagram views"><button aria-pressed="true">Original</button><button aria-pressed="false">Full 3D</button><button aria-pressed="false">Power</button><button aria-pressed="false">Signals</button></div>
+<div class="motion-tools">
+<button class="replay" aria-label="Replay animation" title="Replay animation" disabled><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/></svg></button>
+<button class="playback" aria-label="Pause animation" title="Pause animation" disabled><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></svg></button>
+</div></div>
+<div class="flow-window">
+<figure class="artifact"><a href="../assets/images/rov-block-1.png" class="enlarge" aria-label="Enlarge ROV block diagram with the tether, power converters and eight speed controllers"><img src="../assets/images/rov-block-1.png" loading="lazy" alt="ROV block diagram with the tether, power converters and eight speed controllers"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg></span></a></figure>
+<canvas class="flow-scene" aria-hidden="true"></canvas>
+<button class="flow-zoom" aria-label="Zoom into diagram" title="Zoom into diagram" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path d="M10 7v6"/></svg></button>
+</div>
+<div class="flow-foot"><div class="flow-info">
+<div class="flow-key"><span>Power</span><span>Commands</span><span>Feedback</span></div>
+<p id="flow-caption" aria-live="polite">My original design sent power and signals through the tether. Select Power or Signals to follow each path.</p></div>
+<div class="flow-actions"><button class="flow-back" aria-label="Previous diagram" disabled>←</button><button class="flow-next">Next · Full 3D</button></div></div>
+</div></div>
+<details class="glass"><summary>Design history · 9 Visio files</summary><div class="scroll" tabindex="0"><table><caption>Visio working files by save date</caption><thead><tr><th>Snapshot</th><th>Saved</th><th>Pages</th><th>What changes in the file</th></tr></thead><tbody><tr><th>01</th><td>2025-11-20</td><td>1</td><td>Operator-command and channel/ground detail alongside the subsystem layout.</td></tr><tr><th>02</th><td>2025-11-20</td><td>1</td><td>Expanded power-management and propulsion representation.</td></tr><tr><th>03</th><td>2025-11-21</td><td>1</td><td>96 V architecture with power conditioning, distribution and management.</td></tr><tr><th>04</th><td>2025-11-21</td><td>2</td><td>Instrumentation variants, including IMU/USBL labels.</td></tr><tr><th>05</th><td>2025-11-21</td><td>2</td><td>More explicit on/off, sensor-data and power-data paths.</td></tr><tr><th>06</th><td>2025-11-23</td><td>2</td><td>Diagram key and component-symbol legend added.</td></tr><tr><th>07</th><td>2025-12-01</td><td>2</td><td>Expanded legend for components, flows and acronyms.</td></tr><tr><th>08</th><td>2025-12-02</td><td>4</td><td>Four pages separating combined, power and signal views; still labeled Revision #1.</td></tr><tr><th>09</th><td>2026-01-13</td><td>5</td><td>Five pages with updated power, communication and Fathom X connections.</td></tr></tbody></table></div><p>Our team called these P&amp;IDs. They document electrical interfaces across 20 pages, including pages carried forward between saves.</p><a class="action" href="../assets/docs/ROV-Electrical-Design-Snapshots.zip" download>Download drawings · ZIP, 2.6 MB</a></details>
+</section>
+<section id="budget">
+<div class="kicker">Hardware selection</div>
+<h2>What could we build with a smaller budget?</h2>
+<p>With less money and little time left, I used my diagram to check which parts we could reuse from the university lab.</p>
+<p class="methods">We used House of Quality to rank requirements, TRIZ to explore design conflicts and a Pugh matrix to compare concepts.</p>
+<div class="decision-pair glass">
+<div><h3>Power supply</h3><p>The 4 kW surface supply was beyond our revised budget. I moved propulsion power onboard using two batteries from the lab and kept a separate surface feed for the controls.</p></div>
+<div><h3>Thruster mix</h3><p>We’d considered using eight T500s. I bought one, paired it with the T500 we already had and used six smaller thrusters from the lab for depth control and maneuvering.</p></div>
+</div>
+<details class="glass"><summary>What reusing six thrusters meant for the budget</summary><p>Compared with the all-T500 option, the six smaller thrusters replaced six T500s. At <a class="unit-price" href="https://bluerobotics.com/store/thrusters/t100-t200-thrusters/t500-thruster/">Blue Robotics’ list price</a> of $840 each, that represents $5,040 in potential purchases. This comparison excludes controllers, shipping and taxes.</p></details>
+</section>
+<section id="power">
+<div class="split" id="packaging"><div><div class="kicker">Power distribution</div>
+<h2>Two batteries for two motor voltages</h2>
+<p>I split the propulsion wiring into two circuits so each group of thrusters could run at its own voltage.</p>
+<dl class="power-lines">
+<div><dt>22.2 V</dt><dd>I paired the 10,500 mAh pack with the two T500s, each with its own ESC 500 speed controller.</dd></div>
+<div><dt>14.8 V</dt><dd>I used the 8,000 mAh pack for the six smaller thrusters, each with its own controller.</dd></div>
+<div><dt>12 V → 5 V</dt><dd>I stepped down the surface feed with a buck converter to power the Raspberry Pi and Navigator.</dd></div>
+</dl></div>
+<div class="instrument glass" id="battery-view" role="region" aria-label="Interactive pressure housing"></div></div>
+<details class="glass"><summary>Why I considered a higher tether voltage</summary>
+<p>For the same transmitted power, doubling the voltage from 48 V to 96 V halves the current. With the same cable resistance, resistive heating falls to a quarter. The trade-off was the extra conversion hardware we would need onboard.</p>
+<div class="loss glass"><h3>Calculated cable loss</h3><div><b>48 V</b><span><i></i></span>100%</div><div><b>96 V</b><span><i></i></span>25%</div><small>Relative to the 48 V concept. This calculation holds power and resistance constant and excludes converter losses.</small></div></details>
+</section>
+<section id="choice" class="split">
+<div><div class="kicker">Mechanical integration · SolidWorks</div>
+<h2>Building the frame around the hardware</h2>
+<p>Once I had selected the parts, we laid out the two main thrusters, a vertical pair and four angled thrusters. I helped model the frame around that layout and checked where the cables could enter the housing.</p>
+<p>We chose fixed mounts over swiveling ones to simplify assembly and leave more time for wiring and controls.</p>
+<button type="button" class="open-rov component-view" id="open-frame" aria-controls="frame-view" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2.8 7v10l9.2 5 9.2-5V7ZM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg>Explore the frame</button>
+</div><figure class="viewer"><div class="model"><img class="hero" src="../assets/images/rov-hero.webp" alt="Perspective of the team ROV with the cylindrical housing above the forward thrusters" draggable="false" hidden><img class="front" src="../assets/images/rov-front.webp" alt="Front of the ROV showing both thrusters below the dome" draggable="false" loading="lazy"></div><figcaption><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2.8 7v10l9.2 5 9.2-5V7ZM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg>Team CAD</span><div role="group" aria-label="Vehicle angle"><button aria-pressed="false">Perspective</button><button aria-pressed="true">Front</button></div></figcaption></figure>
+<div class="instrument glass" id="frame-view" hidden></div>
+</section>
+<section id="outcome">
+<div class="split"><div><div class="kicker">Assembly and controls</div>
+<h2>Connecting the pilot to the thrusters</h2>
+<p>I wired the power and signal connections and paired the Navigator flight controller with the Raspberry Pi to run ArduSub. The pilot’s commands travel down the tether to the vehicle, and the camera feed travels back up.</p>
+<p>With help from Codex, I specified, modified and tested a Python interface so I could control each thruster individually.</p>
+<button type="button" class="open-rov component-view" id="inspect-nav" aria-controls="battery-view"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2.8 7v10l9.2 5 9.2-5V7ZM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg>Inspect Navigator</button></div>
+<figure class="artifact"><a href="../assets/images/rov-source-cad.webp" class="enlarge" aria-label="Enlarge Assembled vehicle CAD with the pressure housing above the thrusters"><img src="../assets/images/rov-source-cad.webp" loading="lazy" alt="Assembled vehicle CAD with the pressure housing above the thrusters"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg></span></a><figcaption>Our final SolidWorks assembly with the electronics housing above the thrusters.</figcaption></figure></div>
+<div class="build-close glass" id="bench"><div class="kicker">Project outcome</div><h3>Fully assembled and checked on land</h3>
+<p>Once we assembled the ROV, I checked power and verified that the thrusters responded to forward, neutral and reverse commands. We ran six thrusters together on land. The war interrupted the project before we could run the underwater trial.</p></div>
+<details class="glass" id="software"><summary>Control interface and pilot software</summary>
+<p>I used the Python interface to check individual motor channels. For piloting, I connected ArduSub through Navigator so we could use a PS5 controller at the surface.</p>
+<a href="../assets/images/rov-controls.webp" class="enlarge command-link">View my Raspberry Pi control interface ↗<img src="../assets/images/rov-controls.webp" loading="lazy" alt="My six-channel Python thruster controls" hidden></a>
+<div class="qgc-pair">
+<figure class="artifact">
+<a href="../assets/images/qgc-frame.png" class="enlarge" aria-label="Enlarge the QGroundControl frame setup example"><img src="../assets/images/qgc-frame.png" alt="QGroundControl frame choices with the six-thruster BlueROV2 Vectored example highlighted" loading="lazy" width="1920" height="1040"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg></span></a>
+<figcaption><strong>Frame setup</strong>The frame tells ArduSub which motors to use for each movement. The highlighted preset has six thrusters. Our design called for eight.</figcaption>
+</figure>
+<figure class="artifact">
+<a href="../assets/images/qgc-pilot.png" class="enlarge" aria-label="Enlarge the QGroundControl pilot view example"><img src="../assets/images/qgc-pilot.png" alt="Example underwater video in QGroundControl with the compass, attitude and depth instruments beside it" loading="lazy" width="1280" height="720"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg></span></a>
+<figcaption><strong>Pilot view</strong>The pilot can watch the camera feed and check depth, heading and attitude on the same screen.</figcaption>
+</figure>
+</div>
+<p class="reference-note">Both examples come from slides 42–43 of our midterm presentation. The underwater image and readings are sample data. <a href="https://www.ardusub.com/reference/ardusub/frame-setup-page.html">Frame setup guide</a> · <a href="https://www.ardusub.com/reference/qgroundcontrol/fly-view.html">Pilot view guide</a></p>
+</details>
+<details class="glass"><summary>Design records and model credits</summary>
+<p>I drew the block diagram in Microsoft Visio as part of the team’s electrical design work. The animated process diagram traces the original tethered design. Power and Signals filter the same drawing. The 3D cutaway reuses one battery model to represent two packs. The tray, controller placement and wire routes illustrate a proposed layout with scaled components.</p>
+<p>The eight motor positions are shown in our design. Our on-land test record documents six thrusters running together, with neutral near 1,500 µs.</p></details>
+</section>
+<div class="endlinks"><a href="../index.html#work">All projects</a><a class="action" href="mri-phantom.html">Next · MRI phantom</a></div>
+</article></main><footer class="base"><a href="../index.html">Nizar Al-Masalha</a><a href="mailto:nizar.masalha2003@gmail.com">nizar.masalha2003@gmail.com</a><a href="#top">Back to top</a></footer>
+<dialog aria-label="Image viewer"><button aria-label="Close image"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><img alt=""></dialog></body></html>

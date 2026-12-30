@@ -1,0 +1,137 @@
+/* Recruiting view */
+.discipline{font-size:1rem;color:#badcff;letter-spacing:.015em;margin:0 auto 7px}
+.folio .spotlight p{max-width:60ch}
+.folio .spotlight h1{font-size:clamp(3rem,min(5.5vw,8.3svh),6rem)}
+.launch-actions{flex-direction:row;gap:13px;flex-wrap:wrap}
+.folio .spotlight .role-link,.folio .spotlight .start-tour{border-radius:46px;font-size:1.1rem;padding:0 27px;min-height:55px;margin:0;justify-content:center;letter-spacing:-.02em}
+.folio .spotlight .role-link,.jump-test{border:1px solid #b5d7ff70;background:#9cbffc18;color:white}
+.folio .spotlight .role-link:hover,.jump-test:hover{background:#aac7ff33;text-decoration:none}
+.overview .crop-card{background:radial-gradient(ellipse at 48% 28%,#5373a3 0,#122542 74%)}
+.overview .crop-card img{height:79%;width:100%;object-fit:contain;object-position:center;top:1%}
+.overview .crop-card:after{background:linear-gradient(#09162200 48%,#09162c 80%)}
+#experience{margin-top:clamp(45px,6vw,75px);scroll-margin-top:20px}
+.exp-list{display:grid;grid-template-columns:repeat(3,1fr);padding:clamp(22px,2.45vw,38px);gap:32px}
+.exp-list div+div{border-left:var(--hair);padding-left:32px}
+.exp-list span,.exp-list time{display:block;font-size:.96rem;margin-top:8px}
+.exp-list span{color:#badcff}
+.exp-list time{color:#b7c5dd;font-size:.88rem}
+.folio .exp-list p{font-size:1rem;line-height:1.53;margin:18px 0 0}
+#about .bio-columns{grid-template-columns:1fr}
+.bio-columns dl{display:grid;gap:0 30px;grid-template-columns:repeat(3,1fr)}
+.bio-columns dd{grid-row:2}
+.more-work{margin-top:var(--gap);padding-inline:24px}
+.more-work summary span{margin-left:auto;color:var(--soft);font-size:.92rem}
+.more-work .list{border-top:var(--hair);padding:0;margin:0}
+details.more-work[open]{padding-bottom:6px}
+#my-role{padding:clamp(28px,4.5vw,56px) 0}
+#my-role h2{max-width:32ch}
+.proof-strip{display:grid;grid-template-columns:repeat(3,1fr);max-width:850px;margin:26px auto 20px;padding:19px 0}
+.proof-strip a{color:var(--soft);padding:0 10px;line-height:1.28}
+.proof-strip a+a{border-left:var(--hair)}
+.proof-strip a:hover{color:#fff}
+.proof-strip b{display:block;font-weight:500;letter-spacing:-.045em;font-size:clamp(1.35rem,2.5vw,2.2rem);color:white;margin-bottom:4px}
+.jump-test{display:inline-block;padding:11px 24px;border-radius:30px}
+#bench{row-gap:32px}
+.test-record{grid-column:1/-1;display:grid;align-items:center;grid-template-columns:1fr 1.15fr;gap:30px;padding:clamp(17px,2.2vw,30px)}
+.test-record h3{margin:12px 0}
+.folio .test-record p{font-size:1rem;margin-top:12px}
+#bench .test-record .enlarge{display:block;position:relative;aspect-ratio:auto;overflow:hidden;padding:0 0 35px;border:var(--hair);background:#0c1e35}
+#bench .test-record .enlarge img{position:static;width:100%;height:auto}
+#bench .test-record .enlarge span{inset:auto 0 0;width:100%;font-size:.9rem;height:35px;border-radius:0}
+#tour.fallback .stage img{width:100%;height:100%;object-fit:contain}
+#tour.fallback .loading{display:none}
+#tour .mobile-parts{display:none}
+@media(max-width:1020px){
+ .exp-list{grid-template-columns:1fr;gap:20px}
+ .exp-list div+div{border:0;border-top:var(--hair);padding:19px 0 0}
+ .exp-list h3{float:left}
+ .exp-list time{text-align:right}
+ .exp-list span{clear:both;float:left;width:100%;margin-bottom:10px}
+ .exp-list p{clear:both}
+ .bio-columns dl{display:block}
+ .test-record{grid-template-columns:1fr;gap:14px}
+}
+@media(max-width:740px){
+ .folio .spotlight h1{font-size:clamp(2.1rem,11vw,3.75rem)}
+ .discipline{font-size:.94rem}
+ .folio .spotlight p{max-width:39ch;font-size:1rem;line-height:1.43;margin-top:11px}
+ .folio .spotlight .role-link,.folio .spotlight .start-tour{font-size:clamp(.88rem,3.95vw,1.06rem);padding:0 3.6vw;min-height:49px;gap:6px}
+ .launch-actions{gap:9px}
+ .launch-actions .ic{width:18px;height:18px}
+ .rowtitle a{font-size:.86rem}
+ .more-work{padding-inline:16px}
+ .more-work summary{font-size:1rem;gap:8px}
+ .more-work summary span{font-size:.8rem}
+ .proof-strip{margin:18px 0 14px;padding:16px 0}
+ .proof-strip a{font-size:.86rem;padding:0 6px}
+ #my-role p{font-size:1.01rem;line-height:1.45}
+ #my-role h2{font-size:1.9rem}
+}
+@media(max-width:360px){.more-work summary span{display:none}.launch-actions .ic{display:none}.overview .rowtitle h2{font-size:1.36rem}}
+@media(max-height:440px) and (orientation:landscape){.discipline{display:none}.folio .spotlight p{font-size:.9rem}.folio .spotlight h1{font-size:2rem}.folio .spotlight .launch-actions>a,.folio .spotlight .launch-actions>button{min-height:38px;font-size:.88rem;padding:0 10px}}
+@media(max-width:740px) and (max-height:740px) and (orientation:portrait){
+ .folio #tour.explorer{height:max(565px,calc(100svh - 106px));grid-template-rows:auto minmax(0,49%) minmax(0,1fr)}
+ #tour .display:has(.route-bar:not([hidden])){grid-template-rows:minmax(0,1fr) auto auto auto}
+ #tour .display:has(.route-bar:not([hidden])) .markers,#tour .display:has(.route-bar:not([hidden])) .instruments{display:none}
+ #tour .display:has(.route-bar:not([hidden])) .modelnote{min-height:auto;max-width:none;justify-content:center;text-align:center;font-size:.76rem;padding:4px 8px}
+ #tour .display:has(.route-bar:not([hidden])) .mobile-parts{display:flex;overflow-x:auto;justify-content:space-evenly;padding:3px 1px}
+ #tour .mobile-parts button{padding:6px 3px;font-size:.77rem;color:#bcdcff}
+ #tour .route-bar button{padding:5px 8px;font-size:.8rem}
+ #tour .route-bar{padding:2px}
+ .folio #tour .reader section{align-items:center}
+ .folio #tour .reader p{font-size:.92rem}
+ .folio #tour .reader p+p{font-size:.88rem}
+}
+
+
+@media(max-width:1020px){
+ .exp-list div{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:7px}
+ .exp-list time{grid-area:1/2;margin:0}
+ .exp-list span,.exp-list div p{grid-column:1/-1;margin:0}
+}
+@media(max-width:740px) and (max-height:740px) and (orientation:portrait){
+ .folio #tour.explorer{height:max(454px,calc(100svh - 108px));grid-template-rows:auto minmax(0,48%) minmax(0,1fr)}
+ #tour .reader section{scroll-snap-align:start}
+ .folio #tour .reader small{display:none}
+ .folio #tour .reader h2{font-size:1.16rem}
+ .folio #tour .reader p{font-size:.865rem}
+ .folio #tour .reader p+p{font-size:.82rem}
+ .folio .spotlight .launch-model{height:min(47vw,24svh);margin:15px auto}
+ .folio .spotlight .discipline{font-size:.86rem;margin-bottom:3px}
+ .folio .spotlight p{font-size:.94rem}
+ .folio .spotlight{padding-top:10px}
+}
+@media(max-width:740px) and (max-height:630px) and (orientation:portrait){
+ .folio #tour .display:has(.route-bar:not([hidden])) .modelnote{min-height:0;font-size:.72rem;line-height:1.12}
+ .folio #tour .display:has(.route-bar:not([hidden])) .mobile-parts{padding:0}
+ .folio #tour .reader section{align-items:flex-start}
+}
+
+@media(max-height:635px) and (orientation:portrait){
+ .folio #tour .reader section{padding-block:5px;align-items:center}
+ .folio #tour .reader p+p{display:none}
+ .folio #tour .reader section:last-child p+p{display:block}
+}
+.no-model .stage canvas,.no-model .stage .markers{display:none}
+#tour.fallback .stage img{object-position:center}
+
+#about .focus-line {font-weight:500;color:#fff;font-size:clamp(1.13rem,1.52vw,1.38rem);line-height:1.38;letter-spacing:-.02em;max-width:48ch;text-wrap:pretty}
+#about .design-link {color:#c0deff;text-decoration:underline;text-decoration-color:#b0d6ff88;text-underline-offset:.18em}
+#about .design-link:hover {color:white;text-decoration-color:currentColor}
+#about .intro-bio p {text-wrap:pretty}
+#about .intro-bio .byline {margin-bottom:18px}
+#about .bio-columns {margin-top:clamp(36px,4.3vw,62px)}
+@media(max-width:540px){#about .profile-links {row-gap:6px} #about .profile-links a {display:flex;align-items:center;min-height:44px}}
+
+
+@media(max-width:540px){
+  #about {padding-top:22px}
+  #about .intro-bio .byline {margin-bottom:14px}
+  #about .profile-links {margin-top:18px;justify-content:space-between;gap:10px}
+  #about .profile-links .action {width:auto;padding-inline:15px}
+  #about .intro-bio p:not(.byline) {margin-top:12px}
+}
+@media(max-width:350px){
+  #about .profile-links .action {width:100%}
+  #about .profile-links {justify-content:space-around}
+}

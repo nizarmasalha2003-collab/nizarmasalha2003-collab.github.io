@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1070" preserveAspectRatio="none">
+<defs>
+ <filter id="mist" x="-60%" y="-80%" width="240%" height="270%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="61"/></filter>
+ <filter id="light" x="-60%" y="-80%" width="240%" height="270%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="25"/></filter>
+ <linearGradient id="edge" x1="0" x2=".85" y1=".75" y2="0">
+ <stop stop-color="#255c9d" stop-opacity="0"/><stop offset=".4" stop-color="#5496db"/><stop offset=".83" stop-color="#c9dff3"/><stop offset="1" stop-color="#587da7"/></linearGradient>
+</defs>
+<g fill="none" filter="url(#mist)">
+<path stroke="#20487c" stroke-width="430" d="M-150 400Q650 200 830 70T1750 -520"/>
+<path stroke="#487fb5" stroke-width="230" d="M-40 735C820 602 742 105 1490 -240"/>
+<path stroke="url(#edge)" stroke-width="179" d="M-20 715C920 600 700 90 1340 -166"/>
+<path stroke="#537eac" stroke-width="144" opacity=".78" d="M160 640C900 247 1040 852 1630 627"/>
+<path stroke="#142950" stroke-width="183" d="M300 756C933 420 1089 1003 1846 526"/>
+</g>
+<g fill="none" filter="url(#light)">
+<path stroke="url(#edge)" stroke-width="65" opacity=".66" d="M133 651C925 528 775 81 1340 -166"/>
+<path stroke="#abc7ee" stroke-width="44" opacity=".29" d="M425 527C1000 315 1146 879 1720 550"/>
+</g></svg>

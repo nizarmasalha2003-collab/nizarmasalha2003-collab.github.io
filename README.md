@@ -1,41 +1,21 @@
-# Nizar Al-Masalha — engineering portfolio
+# Nizar Al-Masalha
 
-Mechanical engineering projects in physical hardware, mechanical CAD, thermal systems, materials and research.
+Mechanical engineer · Texas A&M · MBA candidate
 
-**[View the portfolio](https://nizarmasalha2003-collab.github.io/)**
+[View portfolio](https://nizarmasalha2003-collab.github.io/) · [Download résumé](https://nizarmasalha2003-collab.github.io/assets/docs/Nizar-Al-Masalha-Resume.pdf) · [Email me](mailto:nizar.masalha2003@gmail.com)
 
-## Selected work
+## Engineering projects
 
-- [Subsea inspection ROV](projects/subsea-rov.md) — Power & communications · senior design team
-- [CropCore](projects/cropcore.md) — CAD contributor · Invent for the Planet
-- [EMG & rehabilitation research](projects/rehabilitation-research.md) — Undergraduate researcher
-- [Upper-limb movement classification](projects/emg-classification.md) — Feature extraction & analysis · MEEN 423 team
-- [Corrosion in cooling & desalination](projects/corrosion.md) — Team study · MEEN 460
-- [Discontinuities & shaft design](projects/shaft-analysis.md) — Team project · MEEN 368
-- [Lusail Stadium cooling loads](projects/stadium-cooling.md) — Team analysis · MEEN 437 HVAC
-- [Shell Eco-marathon](projects/shell-eco-marathon.md) — Mechanical prototyping · student vehicle team
-- [Materials for biodegradable stents](projects/magnesium-stents.md) — Team materials study · MEEN 223
-- [Engineering scholarship endowment](projects/engineering-economics.md) — Team model · ISEN 302
-
-## About
-
-B.S. Mechanical Engineering, Texas A&M University at Qatar (2026). Engineering MBA candidate, Texas A&M Mays Business School (expected 2027).
-
-Project pages distinguish individual contributions from team outcomes. This repository contains selected summaries and presentation assets, rather than raw university submissions, employer documents or research datasets.
+- [Subsea inspection ROV](https://nizarmasalha2003-collab.github.io/projects/subsea-rov.html) — Power distribution, communications and thruster controls
+- [MRI phantom](https://nizarmasalha2003-collab.github.io/projects/mri-phantom.html) — Organ models and an interactive exploded assembly
+- [CropCore](https://nizarmasalha2003-collab.github.io/projects/cropcore.html) — Mechanical CAD for Invent for the Planet
+- [Stroke rehabilitation research](https://nizarmasalha2003-collab.github.io/projects/rehabilitation-research.html) — Exoskeleton hardware and upper-limb movement classification using EMG data
+- [Shell Eco-marathon](https://nizarmasalha2003-collab.github.io/projects/shell-eco-marathon.html) — Engine tuning and continuously variable transmission adjustments
+- [Lusail Stadium cooling loads](https://nizarmasalha2003-collab.github.io/projects/stadium-cooling.html) — Hourly HVAC load analysis
+- [Corrosion in cooling and desalination systems](https://nizarmasalha2003-collab.github.io/projects/corrosion.html) — Materials and salt exposure
 
 ## Local preview
 
-```sh
-python3 -m http.server 8000
-```
+From the repository root, run `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/).
 
-Open `http://localhost:8000` in a browser.
-
-## Updating the portfolio
-
-- Edit `index.html` for the home page and experience overview.
-- Edit the corresponding `projects/*.html` and `projects/*.md` for project details.
-- Keep public images in `assets/` and describe their origin and attribution in `ASSET_CREDITS.md`.
-- GitHub Pages serves the `main` branch from the repository root.
-
-The site uses plain HTML, CSS and JavaScript, local assets, system fonts and no analytics or external runtime dependencies.
+GitHub Pages serves the root of `main`. See [asset credits](ASSET_CREDITS.md) for model and image sources.

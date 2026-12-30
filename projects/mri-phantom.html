@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MRI phantom — Nizar Al-Masalha</title><meta name="description" content="Nizar Al-Masalha designed the complete MRI phantom in SolidWorks. Explore the full phantom, its bladder, prostate and rectum models, and the exploded assembly."><meta name="theme-color" content="#091426"><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../glass.css"><link rel="stylesheet" href="../work.css?v=14"><script defer src="../glass.js"></script><link rel="stylesheet" href="../phantom.css?v=29"><script defer src="../assets/3d/phantom-parts.js?v=29"></script><script defer src="../assets/3d/phantom.js?v=29"></script></head><body class="folio case" id="top"><a class="skip" href="#main">Skip to content</a><div class="glow"></div>
+<nav class="rail glass" aria-label="Main navigation"><a href="../index.html#main"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>Home</span></a><a href="../index.html#work" aria-current="location"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span>Projects</span></a><a href="../index.html#about"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 7 0 0 1 16 0"/></svg><span>About</span></a><a href="../assets/docs/Nizar-Al-Masalha-Resume.pdf?v=33"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h5"/></svg><span>Resume</span></a><a href="mailto:nizar.masalha2003@gmail.com"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM2 6l10 8L22 6"/></svg><span>Contact</span></a></nav>
+<div class="identity"><a href="../index.html#main"><strong>Nizar Al-Masalha</strong><span>Mechanical Engineer <b>·</b> MBA Candidate</span></a><a class="mail glass" aria-label="Email Nizar" href="mailto:nizar.masalha2003@gmail.com"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM2 6l10 8L22 6"/></svg><span>Get in touch</span></a></div>
+<main id="main"><a class="case-back" href="../index.html#work">‹ &nbsp; All projects</a><div class="case-head"><div>
+<div class="kicker">Mechanical design · SolidWorks · 2026</div>
+<h1>MRI phantom</h1>
+<p>I designed the entire MRI phantom in SolidWorks.</p>
+<p class="context">I modeled the bladder, prostate and rectum as hollow shells we could fill with water. Solid holders position them inside the cylinder.</p>
+</div>
+<section class="glass assembly" aria-label="Print models">
+<div class="parts" role="group" aria-label="Choose a CAD view">
+<button data-part="whole" aria-pressed="true">Phantom</button>
+<button data-part="assembly" aria-pressed="false">Exploded</button>
+<button data-part="organs" aria-pressed="false">Organs</button>
+</div>
+<div class="cad-canvas"><img id="poster" src="../assets/images/phantom-whole.webp?v=29" alt="The three organ models inside the transparent phantom cylinder"><canvas tabindex="0" aria-label="MRI phantom with transparent housing. Drag or use the arrow keys to rotate."></canvas></div>
+<div class="model-key"><span>Bladder</span><span>Prostate</span><span>Rectum</span></div>
+<label id="separation" hidden><input type="range" min="0" max="1000" value="0" step="1" id="separate" aria-label="Move from the assembled phantom through the exploded view to the organs"></label>
+<div class="toolbar"><span id="hint">My print files</span><div class="cad-tools" hidden><button id="farther" aria-label="Zoom out">−</button><button id="closer" aria-label="Zoom in">+</button><button id="reset-cad">Reset</button></div></div>
+<p id="cad-note" aria-live="polite">Drag the slider to open the phantom and isolate the organs.</p>
+</section></div>
+<section class="mechanism comparison">
+<div><div class="kicker">Mechanical integration</div><h2>Solid supports</h2><p>I kept the holders simple and solid. They needed enough strength to support the water-filled models and keep each one in position. An offset arm places the prostate below the bladder and leaves space for the rectum.</p><p>I mounted all three holders on one removable end cap and designed a twist-lock to secure it.</p></div>
+<figure class="still exploded-still"><img loading="lazy" src="../assets/images/phantom-assembly.webp?v=29" alt="Exploded phantom showing the solid gray supports between the organ models and cap"></figure>
+</section>
+<section class="mechanism comparison">
+<div><div class="kicker">Organ geometry</div><h2>Hollow organ models</h2><p>I concentrated the anatomical detail on the bladder, prostate and rectum. I designed each with an internal cavity so we could fill it with water before imaging.</p><p class="source">I reconstructed the assembly from my STL files. The organ view hides the holders and fills in their contact areas for display. The separate twist-lock is omitted.</p></div>
+<figure class="still"><img loading="lazy" src="../assets/images/phantom-organs.webp?v=29" alt="Bladder, prostate and rectum with their solid holders hidden"><figcaption class="model-key"><span>Bladder</span><span>Prostate</span><span>Rectum</span></figcaption></figure>
+</section>
+<div class="read-next"><div class="small-title">Next project</div><a href="cropcore.html">CropCore</a></div></main><footer class="base"><a href="../index.html">Nizar Al-Masalha</a><a href="mailto:nizar.masalha2003@gmail.com">nizar.masalha2003@gmail.com</a><a href="#top">Back to top</a></footer>
+<dialog aria-label="Image viewer"><button aria-label="Close image"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><img alt=""></dialog></body></html>

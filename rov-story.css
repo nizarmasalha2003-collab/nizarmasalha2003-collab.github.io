@@ -1,0 +1,35 @@
+.study #my-role{padding:0;scroll-margin-top:68px}
+.study #my-role #revisions{padding-top:clamp(32px,4.1vw,64px)}
+.study #my-role #revisions h2{max-width:34ch;text-wrap:balance}
+.study .chapters a[href]{flex:1;padding-inline:3px}
+.study .chapters a:last-child{flex:1.3}
+#budget .methods{max-width:72ch;font-size:1rem;color:#b0c5dc;line-height:1.5}
+.decision-pair{margin-top:27px;display:grid;grid-template-columns:1fr 1fr;padding:clamp(22px,2.6vw,38px);gap:clamp(22px,3vw,42px)}
+.decision-pair>div+div{border-left:var(--hair);padding-left:clamp(22px,3vw,42px)}
+.folio .decision-pair h3{color:#c2e1ff;font-size:1.34rem;margin-bottom:.55em}
+.folio .decision-pair p,.folio .power-lines dd{font-size:1.04rem;line-height:1.55;color:#dce7f5}
+.power-lines{margin:26px 0 0}
+.power-lines div{display:grid;grid-template-columns:6.5rem 1fr;gap:14px;align-items:baseline;padding:15px 0;border-top:var(--hair)}
+.power-lines dt{color:#acd6ff;letter-spacing:-.02em;font-size:1.06rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.power-lines dd{margin:0}
+#my-role #bench{display:block;scroll-margin-top:96px;margin-top:clamp(32px,4vw,58px);padding:clamp(22px,3vw,42px);background:linear-gradient(125deg,#2a46677a,#13213c80)}
+#bench h3{font-size:clamp(1.55rem,2.6vw,2.35rem);margin:9px 0 11px;line-height:1.18;text-wrap:balance}
+#bench p{max-width:76ch}
+.folio #my-role :is(.unit-price,.command-link){color:#b9dcff;text-decoration:underline;text-underline-offset:4px}
+#software .command-link{display:inline-block;margin-top:14px}
+#software .command-link img{display:none}
+#outcome .artifact img{max-width:100%}
+@media(max-width:760px){
+ .decision-pair{grid-template-columns:1fr}
+ .decision-pair>div+div{padding:18px 0 0;border:0;border-top:var(--hair)}
+ .power-lines div{grid-template-columns:5.8rem 1fr;gap:10px}
+ .power-lines dt,.folio .power-lines dd{font-size:.97rem}
+ .study #my-role{scroll-margin-top:60px}
+ .study .chapters a[href]{font-size:clamp(.7rem,3.1vw,.86rem)}
+ .study #my-role #revisions{padding-top:26px}
+}
+@media(max-width:355px){.study .chapters a[href]{padding-inline:0}.power-lines div{grid-template-columns:1fr;gap:4px}}
+
+#my-role #budget .methods{margin-top:16px;color:#b2c9e5;font-size:.96rem}
+#my-role .diagram-layout .visio-steps p{font-size:1rem}
+@media(max-width:760px){#my-role .diagram-layout .visio-steps p{font-size:.96rem}#my-role .diagram-layout .visio-steps li:not(:last-child){padding-bottom:16px}}
