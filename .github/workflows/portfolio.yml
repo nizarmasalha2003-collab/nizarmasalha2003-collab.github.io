@@ -1,0 +1,43 @@
+name: Publish portfolio
+on:
+  push:
+    branches: [main, pages-build-check]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify portfolio entry points and downloads
+        run: |
+          set -eu
+          for file in index.html projects/subsea-rov.html projects/mri-phantom.html assets/3d/parts.js assets/docs/Nizar-Al-Masalha-Resume.pdf assets/video/shell-drive.mp4
+          do
+            test -s "$file"
+          done
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  publish:
+    if: github.ref == 'refs/heads/main'
+    needs: package
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    concurrency: portfolio-production
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
